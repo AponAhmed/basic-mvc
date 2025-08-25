@@ -1,0 +1,16 @@
+{
+  "css/app.css": {
+    "file": "assets/style.CWf_MeMZ.css",
+    "src": "css/app.css",
+    "isEntry": true,
+    "names": [
+      "style.css"
+    ]
+  },
+  "js/app.js": {
+    "file": "assets/app.CAjvtGuR.js",
+    "name": "app",
+    "src": "js/app.js",
+    "isEntry": true
+  }
+}
